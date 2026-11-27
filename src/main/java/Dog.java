@@ -1,4 +1,3 @@
-import zero.Color;
 import zero.GameApp;
 import zero.SpriteAnimation;
 

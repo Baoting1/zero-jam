@@ -8,7 +8,6 @@ public class Main extends GameApp {
     private Dog dog;
     private Moon moon;
     private boolean gameOver = false;
-    private SpriteAnimation running;
 
     @Override public void settings() {
         padding(20);
